@@ -4,6 +4,12 @@
   />
 </div>
 
+<p align="center">
+  <a href="https://github.com/ssh0628/ssh0628/blob/main/SonSeungHyun_cv.pdf">
+    <img alt="View CV" src="https://img.shields.io/badge/View%20CV-0369A1?style=for-the-badge">
+  </a>
+</p>
+
 <br>
 
 <h2>👋 About Me</h2>
@@ -26,6 +32,12 @@
 <br>
 
 <h2>📄 Publications</h2>
+
+<b>Assessing Label Reliability in Public Datasets</b> <br>
+Korea Conference on Software Engineering (KCSE) <br>
+First Author | 2027 (Submitted) <br>
+
+<br>
 
 <b>Comparative Study of Multi-ROI Decision Fusion and Crop Strategies for Smartphone Camera-Based Pet Skin Disease Remote Diagnosis Assistance</b> <br>
 Journal of the Institute of Electronics and Information Engineers (IEIE) <br>
