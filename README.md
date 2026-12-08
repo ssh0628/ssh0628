@@ -79,7 +79,7 @@ First Author | 2026 <br>
 
 <div align="center">
 
-  <a href="mailto:thsgus189@cu.ac.kr"><img alt="Email" src="https://img.shields.io/badge/Email-0F766E?style=for-the-badge&logo=maildotru&logoColor=white"></a>
+  <a href="mailto:thsgus1589@cu.ac.kr"><img alt="Email" src="https://img.shields.io/badge/Email-0F766E?style=for-the-badge&logo=maildotru&logoColor=white"></a>
   <a href="https://github.com/ssh0628/ssh0628/blob/main/SonSeungHyun_cv.pdf"><img alt="View CV" src="https://img.shields.io/badge/View%20CV-0369A1?style=for-the-badge&logo=googledocs&logoColor=white"></a>
   <a href="https://www.instagram.com/t.mm.e.t/"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-C13584?style=for-the-badge&logo=instagram&logoColor=white"></a>
 
