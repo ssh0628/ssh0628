@@ -4,12 +4,6 @@
   />
 </div>
 
-<p align="center">
-  <a href="https://github.com/ssh0628/ssh0628/blob/main/SonSeungHyun_cv.pdf">
-    <img alt="View CV" src="https://img.shields.io/badge/View%20CV-0369A1?style=for-the-badge">
-  </a>
-</p>
-
 <br>
 
 <h2>👋 About Me</h2>
@@ -35,13 +29,16 @@
 
 <b>Assessing Label Reliability in Public Datasets</b> <br>
 Korea Conference on Software Engineering (KCSE) <br>
-First Author | 2027 (Submitted) <br>
+First Author | 2027 (Submitted) &nbsp;
+<a href="https://github.com/ssh0628/label-correction"><img align="middle" height="23" alt="GitHub – Label Correction" src="https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white"></a>
 
 <br>
 
 <b>Comparative Study of Multi-ROI Decision Fusion and Crop Strategies for Smartphone Camera-Based Pet Skin Disease Remote Diagnosis Assistance</b> <br>
 Journal of the Institute of Electronics and Information Engineers (IEIE) <br>
-First Author | 2026 <br>
+First Author | 2026 &nbsp;
+<a href="https://github.com/ssh0628/Multi-ROI"><img align="middle" height="23" alt="GitHub – Multi-ROI" src="https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white"></a>
+<a href="https://github.com/ssh0628/Multi-ROI/blob/main/docs/SonSeungHyun_multi-roi_research_portfolio.pdf"><img align="middle" height="23" alt="Research Portfolio – Multi-ROI" src="https://img.shields.io/badge/Research%20Portfolio-0369A1?style=for-the-badge&logo=readthedocs&logoColor=white"></a>
 
 <br>
 
@@ -82,13 +79,9 @@ First Author | 2026 <br>
 
 <div align="center">
 
-  <a href="mailto:thsgus1589@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white">
-  </a>
-
-  <a href="https://www.instagram.com/t.mm.e.t/">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white">
-  </a>
+  <a href="mailto:thsgus189@cu.ac.kr"><img alt="Email" src="https://img.shields.io/badge/Email-0F766E?style=for-the-badge&logo=maildotru&logoColor=white"></a>
+  <a href="https://github.com/ssh0628/ssh0628/blob/main/SonSeungHyun_cv.pdf"><img alt="View CV" src="https://img.shields.io/badge/View%20CV-0369A1?style=for-the-badge&logo=googledocs&logoColor=white"></a>
+  <a href="https://www.instagram.com/t.mm.e.t/"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-C13584?style=for-the-badge&logo=instagram&logoColor=white"></a>
 
 </div>
 
