@@ -35,8 +35,10 @@ First Author | 2027 (Submitted) <br>
 <br>
 
 <b>Comparative Study of Multi-ROI Decision Fusion and Crop Strategies for Smartphone Camera-Based Pet Skin Disease Remote Diagnosis Assistance</b> <br>
-Journal of the Institute of Electronics and Information Engineers (IEIE) <br>
-First Author | 2026 <br>
+<i>Journal of the Institute of Electronics and Information Engineers</i>, <b>63</b>(12), 46–55 <br>
+First Author | 2026.12 (Published) <br>
+<a href="https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003416919"><img align="middle" height="23" alt="KCI – Multi-ROI" src="https://img.shields.io/badge/KCI-174C72?style=for-the-badge&logo=openaccess&logoColor=white"></a>
+<a href="https://github.com/ssh0628/Multi-ROI/blob/main/docs/SonSeungHyun_MultiROI.pdf"><img align="middle" height="23" alt="Paper PDF – Multi-ROI" src="https://img.shields.io/badge/Paper%20PDF-B82F3A?style=for-the-badge&logo=files&logoColor=white"></a>
 <a href="https://github.com/ssh0628/Multi-ROI"><img align="middle" height="23" alt="GitHub – Multi-ROI" src="https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white"></a>
 <a href="https://github.com/ssh0628/Multi-ROI/blob/main/docs/SonSeungHyun_multi-roi_research_portfolio.pdf"><img align="middle" height="23" alt="Research Portfolio – Multi-ROI" src="https://img.shields.io/badge/Research%20Portfolio-0369A1?style=for-the-badge&logo=readthedocs&logoColor=white"></a>
 
